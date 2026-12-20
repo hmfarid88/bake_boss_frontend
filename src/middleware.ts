@@ -201,7 +201,6 @@ const roleRouteMap: Record<UserRole, string[]> = {
     '/purse-ledger',
   ],
 };
-
 const publicRoutes = ['/'];
 
 export default async function middleware(req: NextRequest) {
