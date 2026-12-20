@@ -128,7 +128,6 @@ const roleRouteMap: Record<UserRole, string[]> = {
     '/used-materials',
     '/fancy-goods',
     '/materials-dist-invoice',
-
   ],
   ROLE_SALES: [
     '/datewise-entry-ledger',
