@@ -144,7 +144,7 @@ const Page = () => {
                                         <td>{Number((product.remainingQty).toFixed(2)).toLocaleString('en-IN')}</td>
                                         <td>{Number((product.costPrice * product.remainingQty).toFixed(2)).toLocaleString('en-IN')}</td>
                                         <td>
-                                            <a href="#management-stock-edit" className="btn btn-xs btn-ghost"> <FiEdit size={16} onClick={() => handleEditClick(product.productId)} /> </a>
+                                            {/* <a href="#management-stock-edit" className="btn btn-xs btn-ghost"> <FiEdit size={16} onClick={() => handleEditClick(product.productId)} /> </a> */}
                                         </td>
                                     </tr>
                                 ))}
@@ -159,7 +159,7 @@ const Page = () => {
                             </tfoot>
                         </table>
                     </div>
-                    <div className="modal sm:modal-middle" role="dialog" id="management-stock-edit">
+                    {/* <div className="modal sm:modal-middle" role="dialog" id="management-stock-edit"> */}
                         <div className="modal-box gap-5">
                             <h3 className="font-bold text-lg">Edit Product Qty</h3>
                             <div className="flex flex-col gap-2 p-3">
@@ -181,7 +181,7 @@ const Page = () => {
                                 </a>
                             </div>
                         </div>
-                    </div>
+                    {/* </div> */}
                 </div>
             </div>
         </div>

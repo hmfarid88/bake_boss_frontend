@@ -1,6 +1,5 @@
 'use client'
 import React, { useState, useEffect, useRef } from "react";
-import { useAppSelector } from "@/app/store";
 import { FcPrint } from "react-icons/fc";
 import { useReactToPrint } from 'react-to-print';
 import { useSearchParams } from "next/navigation";
