@@ -32,5 +32,5 @@ jobs:
     - run: npm run build --if-present
     - name: Change Directory
       run: cd /home/frontend/frontend/bake-boss/actions-runner/_work/bake_boss_frontend/bake_boss_frontend
-    - run: pm2 restart 0
+    - run: pm2 restart 5
     
